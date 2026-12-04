@@ -7,6 +7,14 @@
       "ts": 1796421340568,
       "deleted": false,
       "by": "Vic"
+    },
+    {
+      "kind": "rule",
+      "from": "largemen",
+      "to": "large mon",
+      "ts": 1796421385128,
+      "deleted": false,
+      "by": "Vic"
     }
   ]
 }
