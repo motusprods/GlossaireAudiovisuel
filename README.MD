@@ -1,0 +1,1 @@
+Glossaire partagé Intercom Transcribe
