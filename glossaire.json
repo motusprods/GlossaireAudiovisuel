@@ -1,12 +1,364 @@
 {
   "entries": [
     {
+      "kind": "word",
+      "from": "AES67",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "AFL",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "backstage",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "Calrec",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "CCU",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "Clear-Com",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "Dante",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "DiGiCo",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "DMX",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "DSP",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "EVS",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "FreeSpeak",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "HF",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "IEM",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "in-ear",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "JRI",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "Lawo",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "LTC",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "MADI",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "Midas",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "NDI",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "PAD",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "PFL",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "PGM",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "playback",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "Pro Tools",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "PVW",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "QLab",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "RCP",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "Reaper",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "Riedel",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "SDI",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "Sennheiser",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "Shure",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "SNG",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "soundcheck",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "stand-by",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "talkback",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "timecode",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "UHF",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "VHF",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "XLR",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "word",
+      "from": "Yamaha",
+      "to": "",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
       "kind": "rule",
       "from": "avala",
       "to": "ah voila",
       "ts": 1796421456598,
       "deleted": false,
       "by": "Vic"
+    },
+    {
+      "kind": "rule",
+      "from": "back stage",
+      "to": "backstage",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
     },
     {
       "kind": "rule",
@@ -18,11 +370,27 @@
     },
     {
       "kind": "rule",
+      "from": "clearcom",
+      "to": "Clear-Com",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "rule",
       "from": "frais",
       "to": "",
       "ts": 1796421783811,
       "deleted": true,
       "by": "Vic"
+    },
+    {
+      "kind": "rule",
+      "from": "free speak",
+      "to": "FreeSpeak",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
     },
     {
       "kind": "rule",
@@ -34,11 +402,43 @@
     },
     {
       "kind": "rule",
+      "from": "play back",
+      "to": "playback",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "rule",
+      "from": "sound check",
+      "to": "soundcheck",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "rule",
       "from": "t'es",
       "to": "",
       "ts": 1796421791132,
       "deleted": true,
       "by": "Vic"
+    },
+    {
+      "kind": "rule",
+      "from": "talk back",
+      "to": "talkback",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
+    },
+    {
+      "kind": "rule",
+      "from": "time code",
+      "to": "timecode",
+      "ts": 1796421823138,
+      "deleted": false,
+      "by": "Liste initiale"
     }
   ]
 }
