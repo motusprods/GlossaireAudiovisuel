@@ -31,6 +31,14 @@
       "ts": 1796421385128,
       "deleted": false,
       "by": "Vic"
+    },
+    {
+      "kind": "rule",
+      "from": "t'es",
+      "to": "c'est",
+      "ts": 1796421477161,
+      "deleted": false,
+      "by": "Vic"
     }
   ]
 }
