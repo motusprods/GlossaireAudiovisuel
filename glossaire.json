@@ -2,6 +2,14 @@
   "entries": [
     {
       "kind": "rule",
+      "from": "avala",
+      "to": "ah voila",
+      "ts": 1796421456598,
+      "deleted": false,
+      "by": "Vic"
+    },
+    {
+      "kind": "rule",
       "from": "brive",
       "to": "Brice",
       "ts": 1796421412023,
