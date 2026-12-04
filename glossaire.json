@@ -11,17 +11,17 @@
     {
       "kind": "rule",
       "from": "brive",
-      "to": "Brice",
-      "ts": 1796421412023,
-      "deleted": false,
+      "to": "",
+      "ts": 1796421787101,
+      "deleted": true,
       "by": "Vic"
     },
     {
       "kind": "rule",
       "from": "frais",
-      "to": "Fred",
-      "ts": 1796421340568,
-      "deleted": false,
+      "to": "",
+      "ts": 1796421783811,
+      "deleted": true,
       "by": "Vic"
     },
     {
