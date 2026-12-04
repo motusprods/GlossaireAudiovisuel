@@ -1,0 +1,12 @@
+{
+  "entries": [
+    {
+      "kind": "rule",
+      "from": "frais",
+      "to": "Fred",
+      "ts": 1796421340568,
+      "deleted": false,
+      "by": "Vic"
+    }
+  ]
+}
