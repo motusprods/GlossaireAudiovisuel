@@ -35,9 +35,9 @@
     {
       "kind": "rule",
       "from": "t'es",
-      "to": "c'est",
-      "ts": 1796421477161,
-      "deleted": false,
+      "to": "",
+      "ts": 1796421791132,
+      "deleted": true,
       "by": "Vic"
     }
   ]
