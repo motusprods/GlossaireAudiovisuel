@@ -426,6 +426,14 @@
     },
     {
       "kind": "rule",
+      "from": "sophie",
+      "to": "Sophie",
+      "ts": 1796470797093,
+      "deleted": false,
+      "by": "Vic"
+    },
+    {
+      "kind": "rule",
       "from": "sound check",
       "to": "soundcheck",
       "ts": 1796421823138,
