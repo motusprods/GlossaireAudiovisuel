@@ -410,6 +410,14 @@
     },
     {
       "kind": "rule",
+      "from": "le pape",
+      "to": "pop-up",
+      "ts": 1796481574184,
+      "deleted": false,
+      "by": "Vic"
+    },
+    {
+      "kind": "rule",
       "from": "m'a dit",
       "to": "Majid",
       "ts": 1796470786175,
