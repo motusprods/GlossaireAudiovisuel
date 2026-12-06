@@ -355,9 +355,9 @@
     {
       "kind": "rule",
       "from": "avala",
-      "to": "ah voila",
-      "ts": 1796421456598,
-      "deleted": false,
+      "to": "",
+      "ts": 1796565297100,
+      "deleted": true,
       "by": "Vic"
     },
     {
